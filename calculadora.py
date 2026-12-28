@@ -6,42 +6,48 @@ while True:
     else:
         print("senha correta!")
         break 
-1234
 
 idade = int(input("Digite a sua idade: "))
 
-if idade >= 18:
-    print("vc é maior de idade")
+if idade < 18:
+    print("Acesso negado!")
 else:
-    print("vc é menor de idade")
+    print("Acesso permitido!")
 
-n1 =int(input("Digite um numero: "))
-n2 =float(input("digite outro numero: "))
+opcao = 0
 
-if n2!= 0:
-    print ("divisão: ", n1 / n2)
-else:
-    print ("Não é possível dividir por zero")
+while opcao != 5:
 
+    print ("escolha uma operação: ")
+    print ("1 - soma")
+    print ("2 - subtracao")
+    print ("3 - multiplicaçao")
+    print ("4 - divisao!")
+    print ("5 - sair")
 
-print ("escolha uma operação: ")
-print ("1 - soma")
-print ("2 - subtracao")
-print ("3 - multiplicaçao")
-print ("4 - divisao!")
-
-opcao = int((input("digite uma operaçao: ")))
-
-if opcao == 1:
-    print ("soma:  ", n1 + n2)
-elif opcao == 2:
-    print ("subtraçao: ", n1 - n2)
-elif opcao == 3:
-    print ("multiplicacao: ", n1 * n2)
-elif opcao ==4:
-    if n2 != 0:
-        print ("divisao: ", n1 / n2)
+    opcao = int((input("digite uma operaçao: ")))
+  
+    if opcao == 1:
+         n1 =int(input("Digite um numero: "))
+         n2 =float(input("digite outro numero: "))
+         print ("soma:  ", n1 + n2)
+    elif opcao == 2:
+         n1 =int(input("Digite um numero: "))
+         n2 =float(input("digite outro numero: "))
+         print ("subtraçao: ", n1 - n2)
+    elif opcao == 3:
+         n1 =int(input("Digite um numero: "))
+         n2 =float(input("digite outro numero: "))
+         print ("multiplicacao: ", n1 * n2)
+    elif opcao ==4:
+         n1 =int(input("Digite um numero: "))
+         n2 =float(input("digite outro numero: "))
+         if n2 != 0:
+            print ("divisao: ", n1 / n2)
+         else:
+            print ("Não é possível dividir por zero")
+    elif opcao == 5:
+        print("Encerrando a calculadora!")
     else:
-        print ("Não é possível dividir por zero")
-else:
-    print ("opcao inavalida")
+        print ("opcao inavalida")
+ 
